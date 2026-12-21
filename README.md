@@ -1,2 +1,3 @@
-# liver-streams-2027-a
-2027 stream archive shard A for VirtualBeing-Hub
+# Liver stream assets (2027-a)
+
+Generated stream data for the main site.
